@@ -2,7 +2,7 @@
 
 ### Related Links
 
-- [Main Repository](https://github.com/your-repo)
-- [Documentation](https://your-repo.github.io/documentation)
-- [Support](https://your-repo.github.io/support)
-- [Contact Us](mailto:support@yourdomain.com)
+- [Main Repository](https://github.com/OTRLabs/CryptCloud-Platform)
+- [Documentation](https://docs.cryptcloud.cc)
+- [Support](https://docs.cryptcloud.cc/support/)
+- [Contact Us](mailto:cam@cryptcloud.cc)
