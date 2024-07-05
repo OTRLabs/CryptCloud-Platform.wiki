@@ -15,6 +15,7 @@ These `components` are designed to be easy to `extend` and `develop` for differe
 The base `component` is `CryptCloud-Core` is built with `Go` and `Kubernetes`.
 
 
+
 #### Component: [CryptCloud UI]
 The Web based dashboard `component` is `CryptCloud-UI`.
 It communicates primarily with the `CryptCloud-Core` component to get data from the `CryptHub` and `CryptCloud` components.
