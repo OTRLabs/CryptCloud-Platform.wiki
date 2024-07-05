@@ -1,0 +1,99 @@
+vars: {
+    d2-config: {
+        layout-engine: elk
+        theme-id: 300
+    }
+    
+}
+
+cloud infrastructure: {
+    cryptcloud-platform: {
+        components: {
+            cryptcloud-core: {
+                name: cryptcloud-core
+                description: |md
+                    CryptHub's core framework
+                    Acts as the primary backend for all other components.
+                    Based on [go-chi/chi](https://github.com/go-chi/chi)                
+                    |
+                version: 0.0.1
+                modules: {
+                    database: {
+                        name: database
+                        version: 0.0.1
+                        description: |md
+                            Database module. Based on entity framework.
+                            Uses PostgreSQL.
+                            |
+                    }
+
+
+                }
+
+            
+            }
+            
+            cryptcloud-ui: {
+                name: cryptcloud-ui
+                description: |md
+                    CryptHub's UI.
+                    Built with [Vite](https://vitejs.dev/), [React](https://react.dev), and [Blueprint UI](https://blueprintjs.com/)
+
+                    |
+                version: 0.0.1
+                
+
+                
+            }
+            
+        }
+
+    }
+}
+
+
+self-hosted infrastructure: {
+    crypthub-platform: {
+        components: {
+            crypthub-core: {
+                name: crypthub-core
+                description: |md
+                    CryptHub's core framework
+                    Acts as the primary backend for all other components.
+                    Based on [go-chi/chi](https://github.com/go-chi/chi)                
+                    |
+                version: 0.0.1
+                modules: {
+                    database: {
+                        name: database
+                        version: 0.0.1
+                        description: |md
+                            Database module. Based on entity framework.
+                            Uses PostgreSQL.
+                            |
+                    }
+
+
+                }
+
+            
+            }
+            
+            crypthub-ui: {
+                name: crypthub-ui
+                description: |md
+                    CryptHub's UI.
+                    Built with [Vite](https://vitejs.dev/), [React](https://react.dev), and [Blueprint UI](https://blueprintjs.com/)
+
+                    |
+                version: 0.0.1
+
+                
+            }
+            
+        }
+        
+    }        
+}
+
+
